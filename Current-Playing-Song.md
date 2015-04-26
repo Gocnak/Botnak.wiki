@@ -4,7 +4,7 @@ Are people in your chat asking about what song you're playing all the time? Well
 # Setup
 Firstly, you're going to need a last.fm account. If you already have one, skip this step. Go to [last.fm](http://www.last.fm/) and sign up for an account. Keep note of what your account name is.  
 
-Secondly, you're going to want to get a scrobbler. The way that last.fm works is, last.fm receives messages from other programs, plugins etc, that tell it the current song that is playing.
+Secondly, you're going to want to get a scrobbler. The way that last.fm works is, last.fm receives messages from other programs, plugins etc, that tell it the current song that is playing. It stores these messages, and has an API that Botnak can use to tell your chat what is currently playing.
 
 **For music playing in your browser (Spotify, YouTube, etc):**  
 [Chrome Plugin](https://chrome.google.com/webstore/detail/lastfm-scrobbler/hhinaapppaileiechjoiifaancjggfjm)  
