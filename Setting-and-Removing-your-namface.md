@@ -6,3 +6,5 @@
 ![Example](http://i.imgur.com/VK06iF0.png)   
 ### **!removenameface**   
 ![Example](http://i.imgur.com/grgycte.png)   
+### **Making a Nameface**
+![mems](http://i.imgur.com/9BgGqPe.png)
