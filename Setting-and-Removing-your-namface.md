@@ -2,7 +2,7 @@
 
 **!setnameface** and **!removenameface** - Used to set/remove a user's nameface in Botnak's chat   
    
-**!setnameface** [URL]  
+### **!setnameface** [URL]  
 ![Example](http://i.imgur.com/VK06iF0.png)   
-**!removenameface**   
+### **!removenameface**   
 ![Example](http://i.imgur.com/grgycte.png)   
